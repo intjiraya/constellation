@@ -47,7 +47,7 @@ jobs:
           sed -i "s/^pkgrel=.*/pkgrel=1/" "$file"
           grep -E '^(pkgver|pkgrel)=' "$file"
 
-      - uses: KSXGitHub/github-actions-deploy-aur@v4.1.1
+      - uses: KSXGitHub/github-actions-deploy-aur@v4.1.3
         with:
           pkgname: ${{ env.AUR_PKGNAME }}
           pkgbuild: packaging/aur/constellation-bin/PKGBUILD
